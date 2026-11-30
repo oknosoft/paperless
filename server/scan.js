@@ -132,10 +132,6 @@ module.exports = function scan($p, log) {
 
   return async function scan(req, res) {
 
-    if(!server.eve_url) {
-      throw {status: 404, message: `eve_url not defined`};
-    }
-
     const {parsed: {path, paths}, method, query} = req;
     const stat = ping({method, query});
 
