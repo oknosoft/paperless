@@ -67,6 +67,7 @@ class Falsebinding extends WorkPlace {
                   bl = bl.layer;
                 }
                 project.zoom_fit(bl.bounds.expand(300));
+                bar.vcnstr = bl.cnstr;
               }
               else {
                 project.zoom_fit();

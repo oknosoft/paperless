@@ -40,7 +40,7 @@ function findClrs(ox) {
 
 export default function MainProps(props) {
 
-  const {ox, cnstr, block, task, show_spec, changeFull, hideBounds, filter} = props;
+  const {ox, cnstr, vcnstr, block, task, show_spec, changeFull, hideBounds, filter} = props;
   const name = ox.prod_name?.(true);
   const pencil_clrs = findClrs(ox);
 
@@ -129,9 +129,9 @@ export default function MainProps(props) {
       </TableRow>);
     }
 
-    rows.push(...Params({ox, cnstr: 0, filter}));
+    rows.push(...Params({ox, cnstr: 0, vcnstr, filter}));
 
-    cnstr && rows.push(...Params({ox, cnstr, filter}));
+    cnstr && rows.push(...Params({ox, cnstr, vcnstr, filter}));
 
     show_spec && rows.push(...CompleteListSorting({ox, cnstr, show_spec}));
 

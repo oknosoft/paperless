@@ -22,15 +22,15 @@
   "license": "SEE LICENSE IN LICENSE",
   "proxy1": "http://localhost:3016/",
   "proxy2": "https://paperless.ecookna.ru/",
-  "proxy": "https://eco-paperless.oknosoft.ru/",
-  "proxy4": "https://develop.ecookna.ru/",
+  "proxy3": "https://eco-paperless.oknosoft.ru/",
+  "proxy": "https://develop.ecookna.ru/",
   "dependencies": {
     "md5-file": "^5.0",
-    "metadata-react": "2.0.41-beta.1",
-    "metadata-redux": "2.0.41-beta.1",
+    "metadata-react": "2.0.41-beta.2",
+    "metadata-redux": "2.0.41-beta.2",
     "url-join": "^5.0",
-    "wb-core": "github:oknosoft/windowbuilder-core#71ed0b7cf6220f47c3ccd4ba033f9c1c21b56f7c",
-    "wb-forms": "github:oknosoft/windowbuilder-forms#bd302666132af8b9238a2747268eccb66bb5e1a5",
+    "wb-core": "github:oknosoft/windowbuilder-core#d89f261c561f5de1a61fec7493759106ccc50498",
+    "wb-forms": "github:oknosoft/windowbuilder-forms#bab6bf08aaa78ee7f2d755092d3dd8d45e2005f6",
     "xlsx": "^0.18.5"
   },
   "devDependencies": {

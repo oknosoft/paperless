@@ -53,6 +53,7 @@ class Welding extends WorkPlace {
               bl = bl.layer;
             }
             project.zoom_fit(bl.bounds.expand(300));
+            bar.vcnstr = bl.cnstr;
           }
           else {
             if(project.contours.length > 1) {
